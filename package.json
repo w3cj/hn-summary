@@ -19,5 +19,6 @@
 		"@biomejs/biome": "2.2.2",
 		"@types/node": "^24.3.0",
 		"wrangler": "^4.4.0"
-	}
+	},
+	"license": "MIT"
 }
